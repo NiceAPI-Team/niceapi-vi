@@ -1,0 +1,10 @@
+# Keep the original assets byte-for-byte identical to the preview archive.
+* -text
+*.md diff
+*.css diff
+*.svg diff
+*.json diff
+*.txt diff
+*.png binary
+*.ico binary
+*.pdf binary

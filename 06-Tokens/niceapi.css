@@ -1,0 +1,41 @@
+/* NiceAPI · preview */
+:root {
+  --nice-royal: #3043ED;
+  --nice-signal: #FF844D;
+  --nice-iris: #5147E5;
+  --nice-sky: #93C2FF;
+  --nice-lilac: #C994FA;
+  --nice-page: #F5F7FF;
+  --nice-ink: #101731;
+  --nice-muted: #606B85;
+  --nice-night: #0C101C;
+  --nice-success: #08866C;
+  --nice-warning: #9D5911;
+  --nice-error: #C63748;
+  --nice-font: "Segoe UI Variable Text", "Segoe UI", "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --nice-mono: "Cascadia Code", Consolas, monospace;
+  --nice-spacing: 4px;
+  --nice-radius-control: 9px;
+  --nice-radius-ops: 14px;
+  --nice-radius-card: 19px;
+  --nice-radius-hero: 24px;
+  --nice-ease: cubic-bezier(.2,.7,.15,1);
+  --nice-press: 160ms;
+  --nice-enter: 220ms;
+  --nice-wave: 550ms;
+  --nice-surface: #fff;
+  --nice-border: #e5e9f8;
+  --nice-text: #101731;
+  --nice-interactive: #4446ed;
+}
+[data-theme="dark"] {
+  --nice-page: #0c101c;
+  --nice-surface: #141a2a;
+  --nice-border: #273148;
+  --nice-text: #f0f3ff;
+  --nice-muted: #a2aec9;
+  --nice-interactive: #92a1ff;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {--nice-press: 0ms; --nice-enter: 0ms; --nice-wave: 0ms}
+}

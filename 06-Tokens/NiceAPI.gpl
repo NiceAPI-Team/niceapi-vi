@@ -1,0 +1,16 @@
+GIMP Palette
+Name: NiceAPI
+Columns: 4
+#
+ 48  67 237	royal
+255 132  77	signal
+ 81  71 229	iris
+147 194 255	sky
+201 148 250	lilac
+245 247 255	page
+ 16  23  49	ink
+ 96 107 133	muted
+ 12  16  28	night
+  8 134 108	success
+157  89  17	warning
+198  55  72	error

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 248" width="1240" height="496" role="img" aria-label="NiceAPI · Beacon"><g fill="none">
+ <defs>
+   <linearGradient id="sig-fill" x1=".1" x2=".9" y1=".14" y2=".87">
+     <stop stop-color="#889aff"/><stop offset=".24" stop-color="#536cff"/><stop offset=".56" stop-color="#3644f0"/><stop offset="1" stop-color="#5660fa"/>
+   </linearGradient>
+   <linearGradient id="sig-edge" x1=".14" x2=".94" y1="0" y2=".7">
+     <stop stop-color="#d4ddff"/><stop offset=".43" stop-color="#99a8ff"/><stop offset="1" stop-color="#5363fa"/>
+   </linearGradient>
+   <linearGradient id="sig-side" x2=".82" y2=".8">
+     <stop stop-color="#4059ec"/><stop offset=".37" stop-color="#2432bc"/><stop offset=".61" stop-color="#1524a3"/><stop offset="1" stop-color="#3041da"/>
+   </linearGradient>
+   <linearGradient id="sig-trace" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="680" y2="0">
+     <stop stop-color="#6084ff" stop-opacity="0"/><stop offset=".26" stop-color="#6686ff"/><stop offset=".58" stop-color="#fff"/><stop offset=".86" stop-color="#8691fc"/><stop offset="1" stop-color="#fafcff"/>
+   </linearGradient>
+   <radialGradient id="sig-dot" cx=".3" cy=".22" r=".84"><stop stop-color="#ffdbb0"/><stop offset=".34" stop-color="#ffa262"/><stop offset=".83" stop-color="#ff7842"/><stop offset="1" stop-color="#e95125"/></radialGradient>
+   <filter id="sig-soft" x="-50%" y="-65%" width="200%" height="250%"><feGaussianBlur stdDeviation="5"/></filter>
+ </defs>
+ <g class="signal-traces" stroke="url(#sig-trace)" stroke-width="1">
+  <path opacity="0.36" d="M-40 221 C68 235 92 31 234 98 S445 294 778 -56"/><path opacity="0.372" d="M-40 217 C68 232 92 39 234 103 S445 286 778 -48"/><path opacity="0.384" d="M-40 213 C68 229 92 47 234 108 S445 278 778 -40"/><path opacity="0.396" d="M-40 209 C68 226 92 55 234 113 S445 270 778 -32"/><path opacity="0.408" d="M-40 205 C68 223 92 63 234 118 S445 262 778 -24"/><path opacity="0.42" d="M-40 201 C68 220 92 71 234 123 S445 254 778 -16"/><path opacity="0.432" d="M-40 197 C68 217 92 79 234 128 S445 246 778 -8"/><path opacity="0.444" d="M-40 193 C68 214 92 87 234 133 S445 238 778 0"/><path opacity="0.45599999999999996" d="M-40 189 C68 211 92 95 234 138 S445 230 778 8"/><path opacity="0.46799999999999997" d="M-40 185 C68 208 92 103 234 143 S445 222 778 16"/><path opacity="0.48" d="M-40 181 C68 205 92 111 234 148 S445 214 778 24"/><path opacity="0.492" d="M-40 177 C68 202 92 119 234 153 S445 206 778 32"/><path opacity="0.504" d="M-40 173 C68 199 92 127 234 158 S445 198 778 40"/><path opacity="0.516" d="M-40 169 C68 196 92 135 234 163 S445 190 778 48"/><path opacity="0.528" d="M-40 165 C68 193 92 143 234 168 S445 182 778 56"/><path opacity="0.54" d="M-40 161 C68 190 92 151 234 173 S445 174 778 64"/><path opacity="0.552" d="M-40 157 C68 187 92 159 234 178 S445 166 778 72"/><path opacity="0.5640000000000001" d="M-40 153 C68 184 92 167 234 183 S445 158 778 80"/><path opacity="0.576" d="M-40 149 C68 181 92 175 234 188 S445 150 778 88"/><path opacity="0.588" d="M-40 145 C68 178 92 183 234 193 S445 142 778 96"/><path opacity="0.6" d="M-40 141 C68 175 92 191 234 198 S445 134 778 104"/>
+ </g>
+ <g stroke="#fff" stroke-width="1.3" opacity=".72">
+  <path d="M-48 225C119 225 112 84 259 142S501 241 760 -15" pathLength="100" class="sig-track"/>
+  <path d="M-48 225C119 225 112 84 259 142S501 241 760 -15" pathLength="100" class="sig-glint" stroke="#ff844d" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="1 110" opacity="0"/>
+  <circle cx="409" cy="62" r="39" opacity=".7"/><circle cx="409" cy="62" r="62" opacity=".5"/>
+ </g>
+ <g fill="#fff"><path transform="translate(515 102)" d="M0 -14Q1 -1 13 0Q1 1 0 14Q-1 1 -13 0Q-1 -1 0 -14"/><path transform="translate(160 74) scale(.62)" d="M0 -14Q1 -1 13 0Q1 1 0 14Q-1 1 -13 0Q-1 -1 0 -14"/><circle cx="157" cy="136" r="4"/><circle cx="514" cy="157" r="4"/><circle cx="471" cy="62" r="3.5"/></g>
+ <g class="signal-path" fill="none" transform="translate(151 -39) scale(2.45)" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M21 88.5 33.9 81V64.2c0-23.7 36-25.3 36-1.3v16.3c0 10.4 9.4 10.6 14.9 2.5l15.6-22.9" stroke="#2537c4" opacity=".27" filter="url(#sig-soft)" transform="translate(-1 9)" stroke-width="15"/>
+   <path d="M21 88.5 33.9 81V64.2c0-23.7 36-25.3 36-1.3v16.3c0 10.4 9.4 10.6 14.9 2.5l15.6-22.9" stroke="url(#sig-side)" transform="translate(0 3)" stroke-width="13.9"/>
+   <path d="M21 88.5 33.9 81V64.2c0-23.7 36-25.3 36-1.3v16.3c0 10.4 9.4 10.6 14.9 2.5l15.6-22.9" stroke="url(#sig-side)" transform="translate(0 1.5)" stroke-width="13.9"/>
+   <path d="M21 88.5 33.9 81V64.2c0-23.7 36-25.3 36-1.3v16.3c0 10.4 9.4 10.6 14.9 2.5l15.6-22.9" stroke="url(#sig-edge)" stroke-width="13.9"/>
+   <path d="M21 88.5 33.9 81V64.2c0-23.7 36-25.3 36-1.3v16.3c0 10.4 9.4 10.6 14.9 2.5l15.6-22.9" stroke="url(#sig-fill)" stroke-width="13.05" transform="translate(0 .31)"/>
+ </g>
+ <g class="signal-beacon">
+  <circle cx="409" cy="68" r="18" filter="url(#sig-soft)" fill="#fa643b" opacity=".32"/>
+  <circle cx="409" cy="62" r="18" fill="url(#sig-dot)" stroke="#ffc493" stroke-width="1"/>
+ </g></g></svg>

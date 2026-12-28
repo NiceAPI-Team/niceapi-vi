@@ -1,0 +1,293 @@
+{
+  "product": "NiceAPI",
+  "stage": "UI preview 01",
+  "assets": [
+    {
+      "id": "01-Logo/lockup",
+      "label": "横向组合",
+      "pngWidth": 1960
+    },
+    {
+      "id": "01-Logo/mark",
+      "label": "圆角主标",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/avatar",
+      "label": "方形头像",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/symbol",
+      "label": "蓝色图形",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/stack",
+      "label": "竖向组合",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/wordmark",
+      "label": "英文标准字",
+      "pngWidth": 1960
+    },
+    {
+      "id": "01-Logo/white",
+      "label": "白色图形",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/reverse",
+      "label": "深底组合",
+      "pngWidth": 1960
+    },
+    {
+      "id": "01-Logo/mono",
+      "label": "单色横版",
+      "pngWidth": 1960
+    },
+    {
+      "id": "01-Logo/single-ink",
+      "label": "单色图形",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/single-white",
+      "label": "单色反白",
+      "pngWidth": 1024
+    },
+    {
+      "id": "01-Logo/wordmark-white",
+      "label": "反白标准字",
+      "pngWidth": 1960
+    },
+    {
+      "id": "02-Art/current",
+      "label": "汇流",
+      "pngWidth": 2400
+    },
+    {
+      "id": "02-Art/beacon",
+      "label": "信号",
+      "pngWidth": 2480
+    },
+    {
+      "id": "02-Art/starlight",
+      "label": "星芒",
+      "pngWidth": 2160
+    },
+    {
+      "id": "02-Art/crossfade",
+      "label": "交汇",
+      "pngWidth": 2400
+    },
+    {
+      "id": "02-Art/contour",
+      "label": "轮廓",
+      "pngWidth": 2400
+    },
+    {
+      "id": "02-Art/apricot",
+      "label": "暖光",
+      "pngWidth": 2400
+    },
+    {
+      "id": "02-Art/midnight",
+      "label": "夜航",
+      "pngWidth": 2400
+    },
+    {
+      "id": "02-Art/ice",
+      "label": "冰蓝",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/ribbon",
+      "label": "星芒线束",
+      "pngWidth": 2160
+    },
+    {
+      "id": "03-Transparent/beacon",
+      "label": "立体图形",
+      "pngWidth": 2480
+    },
+    {
+      "id": "03-Transparent/flow-white",
+      "label": "汇流反白",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/flow-blue",
+      "label": "汇流亮底",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/weave",
+      "label": "蓝橙交汇",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/weave-light",
+      "label": "明亮交汇",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/ink-trace",
+      "label": "轮廓亮底",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/white-trace",
+      "label": "轮廓反白",
+      "pngWidth": 2400
+    },
+    {
+      "id": "03-Transparent/flare",
+      "label": "四角星芒",
+      "pngWidth": 1024
+    },
+    {
+      "id": "03-Transparent/beacon-pin",
+      "label": "信号节点",
+      "pngWidth": 1024
+    },
+    {
+      "id": "04-Applications/opengraph",
+      "label": "仓库社交图",
+      "pngWidth": 1280
+    },
+    {
+      "id": "04-Applications/opengraph-night",
+      "label": "社交图深色版",
+      "pngWidth": 1280
+    },
+    {
+      "id": "04-Applications/banner",
+      "label": "组织横幅",
+      "pngWidth": 1800
+    },
+    {
+      "id": "04-Applications/poster",
+      "label": "发布海报",
+      "pngWidth": 1080
+    },
+    {
+      "id": "04-Applications/pass",
+      "label": "成员证模板",
+      "pngWidth": 720
+    },
+    {
+      "id": "04-Applications/card-front",
+      "label": "团队名片正面",
+      "pngWidth": 900
+    },
+    {
+      "id": "04-Applications/card-back",
+      "label": "团队名片背面",
+      "pngWidth": 900
+    },
+    {
+      "id": "04-Applications/signature",
+      "label": "邮件签名",
+      "pngWidth": 880
+    },
+    {
+      "id": "04-Applications/desktop",
+      "label": "桌面壁纸",
+      "pngWidth": 2560
+    },
+    {
+      "id": "04-Applications/phone",
+      "label": "手机壁纸",
+      "pngWidth": 1170
+    }
+  ],
+  "icons": [
+    "aperture",
+    "beam",
+    "panel",
+    "chevron",
+    "home",
+    "user",
+    "house",
+    "star",
+    "monitor",
+    "route",
+    "layers",
+    "play",
+    "terminal",
+    "key",
+    "receipt",
+    "book",
+    "network",
+    "node",
+    "sliders",
+    "users",
+    "pulse",
+    "audit",
+    "shield",
+    "search",
+    "moon",
+    "sun",
+    "up",
+    "down",
+    "right",
+    "left",
+    "forward",
+    "diagonal",
+    "plus",
+    "cross",
+    "check",
+    "menu",
+    "refresh",
+    "alert",
+    "bolt",
+    "history",
+    "clock",
+    "money",
+    "dollar",
+    "stack",
+    "copy",
+    "eye",
+    "eyeOff",
+    "info",
+    "edit",
+    "trash",
+    "upload",
+    "download",
+    "more",
+    "mail",
+    "logout",
+    "calendar",
+    "lock",
+    "spark",
+    "send",
+    "stop",
+    "globe",
+    "code",
+    "filter",
+    "tag",
+    "chart",
+    "folder",
+    "gift",
+    "pin",
+    "bell",
+    "database",
+    "compass",
+    "grid",
+    "pause"
+  ],
+  "app": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    180,
+    192,
+    256,
+    512
+  ]
+}
