@@ -2,7 +2,7 @@
 
 # NiceAPI 品牌视觉识别系统
 
-**UI Preview 01**　·　NiceAPI-Team 内部设计资料
+**VI Preview 01**　·　[NiceAPI-Team](https://github.com/NiceAPI-Team)　·　[NiceAPI 项目](https://github.com/NiceAPI-Team/niceapi)
 
 [下载原始素材包](https://github.com/NiceAPI-Team/niceapi-vi/releases/download/v0.1.0-preview.1/NiceAPI-VI-Preview.1.zip)　·　[阅读 14 页品牌手册](NiceAPI-VI.pdf)　·　[查看使用说明](使用说明.md)　·　[浏览资产清单](资产清单.json)
 
